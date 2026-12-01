@@ -9,6 +9,10 @@ Toujours appliquer ces instructions, y compris après un `/clear`.
 - Une copie locale non versionnée existe à la racine du dossier de travail de la session (`/home/user/MDC/CLAUDE.md`) pour être relue après un `/clear`. La mettre à jour à chaque modification.
 - Ne pas copier ces informations sur la branche par défaut ni sur d'autres branches.
 
+## Confidentialité
+- Ne jamais stocker (fichiers, commits, notes) les informations sensibles : RIB / coordonnées bancaires, NIF, STAT, RCS, numéros de compte, et toute donnée similaire.
+- Si un document en a besoin, laisser un champ à remplir par Tiavina.
+
 ## Légende
 [V] = vérifié dans les documents internes du dépôt MDC · [S] = supposé / non confirmé · [?] = à compléter par Tiavina
 
@@ -21,9 +25,8 @@ Toujours appliquer ces instructions, y compris après un `/clear`.
 - Adresse : Lot II L 4 DE Ankadivato, Antananarivo 101 [V]
 - Contact : contact@datacamp.business · +261 38 59 637 90 (tél. + WhatsApp) [V] · horaires lun–ven 8h00–16h30 [V]
 - Site : www.datacamp.business [S] (domaine déduit de l'e-mail, mise en ligne non confirmée)
-- NIF [NIF à renseigner] · STAT [STAT à renseigner] · RCS [RCS à renseigner] [V]
 - Fiscalité : impôt synthétique, factures sans TVA [V]
-- Banque : [banque à renseigner] [V] · MVola pour les particuliers [V]
+- Paiement accepté : virement bancaire, MVola pour les particuliers [V]
 - LinkedIn / Facebook : [?]
 
 ### Équipe
