@@ -1,7 +1,7 @@
 # Fiche projet — ERP MDC (Madagascar Data Camp)
 
 Dernière mise à jour : 01/12/2026 · Session d'origine : « Assistant ERP »
-Dépôt : `tiavinanu9ance/mdc`, branche `claude/peaceful-meitner-stnfq9` (dernier commit `9ff5a24`)
+Dépôt : `tiavinanu9ance/mdc`, branche `claude/peaceful-meitner-stnfq9` (fiche ajoutée au commit `81fdb0a`)
 
 ## 1. Objectif
 ERP interne pour MDC : facturation automatique (proformas → factures), gestion des formations (planning, dossiers par société, 6 phases MDC), suivi des dossiers FMFP, rôles et accès.
