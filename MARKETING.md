@@ -25,7 +25,11 @@ Statut : **en construction** (questionnaire de cadrage lancé le 05/12/2026). Ri
 - Indicateurs de suivi : [?]
 
 ## Propositions de Claude (05/12/2026) — NON validées
-Voir le détail dans la discussion du 05/12/2026 ; à valider point par point.
+1. **Budget 100 000 Ar/mois** : concentrer sur Facebook/Instagram Ads (B2C, parents) ; LinkedIn Ads trop cher pour ce budget → LinkedIn en organique (B2B).
+2. **Canaux B2B** : prospection directe + réactivation anciens clients (e-mail, appels, visites) + LinkedIn organique.
+3. **Canaux B2C** : Facebook/Instagram (ads + contenus), WhatsApp, mass mailing anciens apprenants.
+4. **Message pivot** : IA = « ne soyez pas remplacé, apprenez à travailler avec l'IA » ; Excel/Power BI = résultats concrets et employabilité.
+5. **Préparation des Ads de janvier** : pages, visuels, offre d'appel et formulaire/WhatsApp prêts avant fin décembre.
 
 ## Décisions validées
 - (aucune pour l'instant)

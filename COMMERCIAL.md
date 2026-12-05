@@ -41,7 +41,13 @@ Statut : **en construction** (questionnaire de cadrage lancé le 05/12/2026). Ri
 - Fidélisation / réachat : [?]
 
 ## Propositions de Claude (05/12/2026) — NON validées
-Voir le détail dans la discussion du 05/12/2026 ; à valider point par point.
+1. **Objectif chiffré** : 150 M Ar/an ≈ 12,5 M Ar/mois ≈ 3,7× les factures 2026 connues (≈ 40 M Ar). Prix moyen ≈ 450 000 Ar/participant/module → ≈ 330 inscriptions-modules/an (≈ 28/mois), hors accompagnements.
+2. **Capacité** : 2 sessions/sem × ~46 semaines ≈ 92 sessions/an max. Charge saine visée ≤ 70 % (≈ 5-6 sessions/mois). Avec 8 participants/session → ≈ 42 sessions/an (OK) ; avec 5/session → ≈ 67 sessions/an (limite).
+3. **Seuil de recrutement 2e formateur** (vacataire d'abord) : charge réservée > 6 sessions/mois pendant 2 mois consécutifs, ou pipe signé > 70 % de la capacité à 2 mois.
+4. **Répartition du CA visée** : B2B ≈ 70 % (grands comptes + anciens clients + PME), B2C ≈ 30 % la 1re année, à ajuster.
+5. **Rôles** : Tiavina = grands comptes, validation devis/contrats, finance ; Lianiaina = formation + suivi clients PME/B2C, prospection, contenus ; Claude = stratégie, plans, contenus, modèles, suivi des indicateurs.
+6. **Contrats** : convention de formation signée + acompte 70 % encaissé avant démarrage (pas de démarrage sans acompte) ; solde 30 % sous X jours après la fin ; pénalités de retard ; clause d'annulation/report ; attestation remise après solde.
+7. **Offre 2027** : IA comme offre phare (« IA au travail ») ; Excel/Power BI plus impactants (projet réel du participant, tableau de bord livré en fin de formation) ; offres B2C dédiées (adultes, jeunes).
 
 ## Décisions validées
 - (aucune pour l'instant)
