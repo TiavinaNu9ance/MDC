@@ -23,6 +23,20 @@ Statut : **en construction** (questionnaire de cadrage lancé le 05/12/2026). Ri
 - Pas de responsable : maîtrise stricte des budgets ; Claude sert de support pour fonctionner avec un minimum de personnel
 - Capacité max Lianiaina : 2 sessions par semaine (« 15 chacune » : heures ou participants → à confirmer) ; ne pas surcharger ; définir le seuil de recrutement d'un 2e formateur
 
+## Réponses bloc 2 (05/12/2026) [V]
+- Capacité : 2 sessions de **15 h** par semaine max (= 30 h/sem) pour Lianiaina
+- Temps Tiavina : matinées pour MDC ; après-midi : prospection et tâches sans déplacement (légères)
+- Lianiaina : 100 % MDC (formation + commercial)
+- Charges fixes connues ≈ 0,9 M Ar/mois (personnel ≈ 0,8 M Ar + prime sur clients apportés, Ads 0,1 M Ar) ; autres charges : [?]
+- Anciens clients : tous à relancer ; HubSpot pas à jour
+- Liste anciens apprenants : > 100 contacts, **sans consentement** pour recevoir des e-mails
+- Étudiants : **universitaires uniquement**, vacances scolaires et samedis ; format selon inscriptions
+- B2C prioritaire aussi : **particuliers qui veulent monter en compétences** ; prix des formations inchangés ; trouver un modèle économique viable (paiement échelonné / abonnement à étudier)
+- Sessions B2C principalement **en ligne** + événements en présentiel à imaginer
+- Concurrents cités : Numerika, Tia Xcel, Data Pilote Consulting
+- Nouveautés 2027 voulues : boom IA ; nouvelle manière de former sur Excel / Power BI ; **plateforme client** pour suivre l'évolution de la formation
+- Un assistant séparé « développement produits MDC » sera créé par Tiavina (calibrage des formations, abonnement, plateforme)
+
 ## Cibles souhaitées [V]
 - B2B : grandes entreprises (toujours) ; réactivation des anciens clients ; petites entreprises (nouveau)
 - B2C (à développer fortement) : anciens apprenants (liste e-mail) ; parents pour former leurs enfants (Excel, Power BI)
@@ -40,14 +54,16 @@ Statut : **en construction** (questionnaire de cadrage lancé le 05/12/2026). Ri
 - FMFP comme levier commercial : [?]
 - Fidélisation / réachat : [?]
 
-## Propositions de Claude (05/12/2026) — NON validées
-1. **Objectif chiffré** : 150 M Ar/an ≈ 12,5 M Ar/mois ≈ 3,7× les factures 2026 connues (≈ 40 M Ar). Prix moyen ≈ 450 000 Ar/participant/module → ≈ 330 inscriptions-modules/an (≈ 28/mois), hors accompagnements.
-2. **Capacité** : 2 sessions/sem × ~46 semaines ≈ 92 sessions/an max. Charge saine visée ≤ 70 % (≈ 5-6 sessions/mois). Avec 8 participants/session → ≈ 42 sessions/an (OK) ; avec 5/session → ≈ 67 sessions/an (limite).
-3. **Seuil de recrutement 2e formateur** (vacataire d'abord) : charge réservée > 6 sessions/mois pendant 2 mois consécutifs, ou pipe signé > 70 % de la capacité à 2 mois.
-4. **Répartition du CA visée** : B2B ≈ 70 % (grands comptes + anciens clients + PME), B2C ≈ 30 % la 1re année, à ajuster.
-5. **Rôles** : Tiavina = grands comptes, validation devis/contrats, finance ; Lianiaina = formation + suivi clients PME/B2C, prospection, contenus ; Claude = stratégie, plans, contenus, modèles, suivi des indicateurs.
-6. **Contrats** : convention de formation signée + acompte 70 % encaissé avant démarrage (pas de démarrage sans acompte) ; solde 30 % sous X jours après la fin ; pénalités de retard ; clause d'annulation/report ; attestation remise après solde.
-7. **Offre 2027** : IA comme offre phare (« IA au travail ») ; Excel/Power BI plus impactants (projet réel du participant, tableau de bord livré en fin de formation) ; offres B2C dédiées (adultes, jeunes).
+## Propositions de Claude — en attente de validation
+- **Paiement échelonné B2C** (prix inchangés) : paiement en 2-3 fois via MVola, accès à la partie suivante conditionné au paiement ; option « pass » mensuel par parcours. Calibrage détaillé → assistant produits.
+- **Seuil de recrutement 2e formateur** (vacataire d'abord) : > 6 sessions/mois réservées pendant 2 mois consécutifs.
+- **Charge Lianiaina** : viser ≈ 20 h de formation/sem en moyenne (5-6 sessions/mois) pour lui laisser du temps commercial.
+- **Liste anciens apprenants** : 1 message unique de demande d'accord (e-mail/WhatsApp), puis envoi uniquement à ceux qui acceptent.
 
-## Décisions validées
-- (aucune pour l'instant)
+## Décisions validées (05/12/2026)
+- **Objectif CA 2027 : 150 M Ar minimum** (≈ 12,5 M Ar/mois ≈ 330 inscriptions-modules/an à ≈ 450 000 Ar)
+- **Répartition CA : 60 % B2B / 40 % B2C**
+- **Rôles** : Tiavina = grands comptes, validation devis/contrats, finance, validation des tâches ; Lianiaina = formations, suivi PME/B2C, prospection, contenus (pas de finance) ; Claude = stratégie, plans, contenus, modèles, suivi des indicateurs
+- **Contrats B2B uniquement** : convention signée ; **70 % payés au plus tard 15 jours avant le début** ; solde 30 % après ; **attestation remise uniquement après paiement des 30 %**. Pas de contrat pour les particuliers.
+- **Offre** : IA = offre phare (message commercial à retravailler) ; Excel / Power BI = chaque participant repart avec un tableau de bord sur ses propres données
+- **Client exclu** : Orange Madagascar

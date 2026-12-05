@@ -35,15 +35,16 @@ Claude est **responsable de toutes les stratégies marketing et commerciales** d
 - Site : www.datacamp.business [S] (domaine déduit de l'e-mail, mise en ligne non confirmée)
 - Fiscalité : impôt synthétique, factures sans TVA [V]
 - Paiement accepté : virement bancaire, MVola pour les particuliers [V]
-- LinkedIn / Facebook : [?]
+- Pages Facebook et LinkedIn : existantes (URL : [?]) ; site web pas encore en ligne
 
 ### Équipe (MAJ 05/12/2026)
 - Uniquement **Tiavina (CEO)** et **Lianiaina** [V] — Haja, Toky, Tsiry ne font plus partie de l'équipe [V]
 - La stratégie doit être construite autour de cette équipe de 2 personnes [V]
-- Contraintes : [?] (à discuter)
+- Contraintes : Tiavina salarié ailleurs (matinées MDC + après-midi sans déplacement), n'anime plus de formations sauf exception ; Lianiaina 100 % MDC, capacité max 30 h de formation/sem ; budgets à maîtriser strictement
 
 ### Offre (MAJ 05/12/2026)
 - Formations : **Power BI, Excel, IA** uniquement [V] — **Notion abandonné** [V]
+- Développement produits (calibrage, abonnement, plateforme client) : confié à un assistant « produits » séparé [V]
 - Accompagnements et formations maintenus comme avant ; stratégies à définir [V]
 - Formats (historique) : présentiel (Antananarivo, partout à Madagascar, intra-entreprise) ou en ligne ; groupe ou individuel [V]
 - Services annexes (historique) : location PC (50 000 Ar/PC), déplacement formateur (30 000 Ar/jour), fournitures (15 000 Ar/pax), restauration (20 000 Ar/pax), location salle (variable) [V]
@@ -64,7 +65,7 @@ Claude est **responsable de toutes les stratégies marketing et commerciales** d
 
 ### Conditions commerciales
 - Paiement inchangé : en général 70 % avant / 30 % après la formation (exceptions possibles) ; virement ou MVola (particuliers) [V]
-- **À renforcer avec des contrats** [V] — modèle à définir [?]
+- **Contrats B2B** : 70 % au plus tard 15 j avant le début, 30 % après, attestation après solde [V] ; pas de contrat pour les particuliers [V]
 
 ### Clients
 - À définir avec les stratégies marketing et commerciale [?]
@@ -73,7 +74,8 @@ Claude est **responsable de toutes les stratégies marketing et commerciales** d
 - CRM : HubSpot [V]
 
 ### Concurrence
-- Plusieurs concurrents, à détailler [?] — connu : Data Pilote Consulting (datapiloteconsult.com) [V]
+- Cités par Tiavina : **Numerika**, **Tia Xcel**, **Data Pilote Consulting** (datapiloteconsult.com) [V]
+- Recherche web 05/12/2026 : Numerika cité comme organisme « Formation Pro » à Antananarivo (Excel, Power Query) sur un profil freelance ; aucun site officiel trouvé. Tia Xcel : aucun résultat. Analyse via leurs pages Facebook à faire [?]
 
 ### Présence en ligne
 - À définir [?] — recherche web du 01/12/2026 : aucun résultat pour « Madagascar Data Camp » ni « datacamp.business » [V]

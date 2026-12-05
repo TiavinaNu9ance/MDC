@@ -24,12 +24,18 @@ Statut : **en construction** (questionnaire de cadrage lancé le 05/12/2026). Ri
 - Présence en ligne : [?]
 - Indicateurs de suivi : [?]
 
-## Propositions de Claude (05/12/2026) — NON validées
-1. **Budget 100 000 Ar/mois** : concentrer sur Facebook/Instagram Ads (B2C, parents) ; LinkedIn Ads trop cher pour ce budget → LinkedIn en organique (B2B).
-2. **Canaux B2B** : prospection directe + réactivation anciens clients (e-mail, appels, visites) + LinkedIn organique.
-3. **Canaux B2C** : Facebook/Instagram (ads + contenus), WhatsApp, mass mailing anciens apprenants.
-4. **Message pivot** : IA = « ne soyez pas remplacé, apprenez à travailler avec l'IA » ; Excel/Power BI = résultats concrets et employabilité.
-5. **Préparation des Ads de janvier** : pages, visuels, offre d'appel et formulaire/WhatsApp prêts avant fin décembre.
+## Propositions de Claude — en attente de validation
+- **Messages IA (plus commerciaux)** — à choisir :
+  1. « L'IA ne vous remplacera pas. Celui qui la maîtrise, si. Soyez celui-là. »
+  2. « Ce qui vous prend une journée, faites-le en une heure. »
+  3. « En 12 heures, devenez la personne qui maîtrise l'IA dans votre équipe. »
+  4. « Vos collègues utilisent déjà l'IA. Et vous ? »
+  5. « Travaillez moins dur, travaillez plus malin : l'IA au service de votre métier. »
+- **Consentement e-mail** : collecter l'accord avant tout mass mailing (loi malgache sur la protection des données personnelles, n° 2014-038 [S], à vérifier).
 
-## Décisions validées
-- (aucune pour l'instant)
+## Décisions validées (05/12/2026)
+- **Ads uniquement sur Facebook** (Instagram écarté : cibles peu présentes) ; budget 100 000 Ar/mois ; **lancement en janvier 2027**
+- **LinkedIn en organique** pour le B2B (page existante)
+- Préparation avant fin décembre 2026 : page Facebook, visuels, offre d'appel, formulaire / WhatsApp
+- Pages existantes : Facebook et LinkedIn [V] ; site web pas encore en ligne [V]
+- Message Excel / Power BI : résultats concrets (tableau de bord sur ses propres données)
