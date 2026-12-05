@@ -92,6 +92,19 @@ Statut : **en construction** (questionnaire de cadrage lancé le 05/12/2026). Ri
 - Recrutement : formateur salarié début 2027 (plan nov.) vs vacataire au-delà de 6 sessions/mois (validé 05/12)
 - Seuil de rentabilité : 3,5 M/mois (calcul Claude, hors impôts) vs ≥ 5 M/mois si impôts 25 % + 5 % de coûts → à recalculer avec le vrai taux d'impôt
 
+## Décisions validées (05/12/2026 — suite)
+- **Objectif 2027 : 150 M Ar** confirmé par Tiavina (remplace les 100 M du plan de novembre)
+- **Recrutement** : vacataire (plutôt que formateur salarié début 2027), au-delà de 6 sessions/mois pendant 2 mois
+- **Pass MDC (B2C, particuliers payant eux-mêmes)** : **Excel 70 000 Ar/mois · Power BI 100 000 Ar/mois · IA 100 000 Ar/mois** ; contenu = **sessions thématiques** (pas le parcours de base, qui reste au catalogue)
+- **Visio payante** (≈ 60 000-80 000 Ar/mois) : validée
+- Calendrier : Ads lun. 4 janv. 2027 · masterclass sam. 16 et sam. 30 janv. · Pass à partir de la semaine du 1er févr.
+
+## Propositions Claude sur le Pass thématique — en attente
+- 2 sessions thématiques en direct de 2 h par mois et par Pass + replays + groupe WhatsApp ; une session sert tous les abonnés (jusqu'à 30-50 en direct) → ≈ 3 h/sem de Lianiaina pour les 3 Pass
+- Sans engagement, paiement MVola avant le 5 du mois, accès suspendu si impayé ; attestation de participation (pas de niveau)
+- Calcul : B2C 40 % = 60 M/an = 5 M/mois → ≈ 55 abonnés actifs à ≈ 90 000 Ar ; avec 10-20 % de désabonnements/mois [S] → ≈ 8-11 nouveaux abonnés/mois. Le Pass seul ne portera pas tout le B2C au début : compléter avec ventes catalogue aux particuliers, universitaires, événements
+- Option : « Pass Data » Excel + Power BI groupé (prix à définir)
+
 ## Décisions validées (05/12/2026)
 - **Objectif CA 2027 : 150 M Ar minimum** (≈ 12,5 M Ar/mois ≈ 330 inscriptions-modules/an à ≈ 450 000 Ar)
 - **Répartition CA : 60 % B2B / 40 % B2C**
