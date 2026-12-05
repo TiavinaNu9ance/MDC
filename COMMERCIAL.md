@@ -56,9 +56,6 @@ Statut : **en construction** (questionnaire de cadrage lancé le 05/12/2026). Ri
 
 ## Propositions de Claude — en attente de validation
 - **Paiement échelonné B2C** (prix inchangés) : paiement en 2-3 fois via MVola, accès à la partie suivante conditionné au paiement ; option « pass » mensuel par parcours. Calibrage détaillé → assistant produits.
-- **Seuil de recrutement 2e formateur** (vacataire d'abord) : > 6 sessions/mois réservées pendant 2 mois consécutifs.
-- **Charge Lianiaina** : viser ≈ 20 h de formation/sem en moyenne (5-6 sessions/mois) pour lui laisser du temps commercial.
-- **Liste anciens apprenants** : 1 message unique de demande d'accord (e-mail/WhatsApp), puis envoi uniquement à ceux qui acceptent.
 
 ## Décisions validées (05/12/2026)
 - **Objectif CA 2027 : 150 M Ar minimum** (≈ 12,5 M Ar/mois ≈ 330 inscriptions-modules/an à ≈ 450 000 Ar)
@@ -67,3 +64,6 @@ Statut : **en construction** (questionnaire de cadrage lancé le 05/12/2026). Ri
 - **Contrats B2B uniquement** : convention signée ; **70 % payés au plus tard 15 jours avant le début** ; solde 30 % après ; **attestation remise uniquement après paiement des 30 %**. Pas de contrat pour les particuliers.
 - **Offre** : IA = offre phare (message commercial à retravailler) ; Excel / Power BI = chaque participant repart avec un tableau de bord sur ses propres données
 - **Client exclu** : Orange Madagascar
+- **Charge Lianiaina** : ≈ 20 h de formation/sem en moyenne (5-6 sessions/mois), le reste pour le commercial
+- **Recrutement 2e formateur** (vacataire d'abord) : dès > 6 sessions/mois réservées pendant 2 mois consécutifs
+- **Anciens apprenants** : idée retenue d'un message unique de demande d'accord avant tout mailing (à exploiter)

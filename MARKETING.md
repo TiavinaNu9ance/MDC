@@ -25,13 +25,12 @@ Statut : **en construction** (questionnaire de cadrage lancé le 05/12/2026). Ri
 - Indicateurs de suivi : [?]
 
 ## Propositions de Claude — en attente de validation
-- **Messages IA (plus commerciaux)** — à choisir :
-  1. « L'IA ne vous remplacera pas. Celui qui la maîtrise, si. Soyez celui-là. »
-  2. « Ce qui vous prend une journée, faites-le en une heure. »
-  3. « En 12 heures, devenez la personne qui maîtrise l'IA dans votre équipe. »
-  4. « Vos collègues utilisent déjà l'IA. Et vous ? »
-  5. « Travaillez moins dur, travaillez plus malin : l'IA au service de votre métier. »
+- **Message IA** : Tiavina aime l'idée de « Travaillez moins dur, travaillez plus malin » mais trop long, pas assez vendeur → versions courtes proposées le 05/12/2026, choix en attente.
 - **Consentement e-mail** : collecter l'accord avant tout mass mailing (loi malgache sur la protection des données personnelles, n° 2014-038 [S], à vérifier).
+
+## Points en attente
+- Analyse des concurrents (pages Facebook Numerika, Tia Xcel) et de nos pages : reportée par Tiavina
+- Autres charges mensuelles, minimum de participants en ligne, offre d'appel pour les Ads de janvier
 
 ## Décisions validées (05/12/2026)
 - **Ads uniquement sur Facebook** (Instagram écarté : cibles peu présentes) ; budget 100 000 Ar/mois ; **lancement en janvier 2027**
