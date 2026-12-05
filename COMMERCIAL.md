@@ -105,6 +105,13 @@ Statut : **en construction** (questionnaire de cadrage lancé le 05/12/2026). Ri
 - Calcul : B2C 40 % = 60 M/an = 5 M/mois → ≈ 55 abonnés actifs à ≈ 90 000 Ar ; avec 10-20 % de désabonnements/mois [S] → ≈ 8-11 nouveaux abonnés/mois. Le Pass seul ne portera pas tout le B2C au début : compléter avec ventes catalogue aux particuliers, universitaires, événements
 - Option : « Pass Data » Excel + Power BI groupé (prix à définir)
 
+## Pass thématique — propositions de l'assistant produits (05/12/2026), en attente de Tiavina
+- **Créneaux** : Excel mardi 18 h 30 (sem. 1 et 3) · Power BI jeudi 18 h 30 (sem. 2 et 4) · IA samedi 9 h (sem. 2 et 4) ; thèmes février-juillet 2027 définis (fiche « 02 Fiche produit - Pass MDC » sur le PC de Tiavina)
+- Replays de toutes les sessions passées tant que l'abonnement est actif ; attestation de participation semestrielle ; Google Classroom (1 classe/Pass) + communauté WhatsApp
+- **Formules groupées** : Pass Data (Excel + Power BI) 150 000 Ar/mois (au lieu de 170 000) ; Pass Intégral (3 Pass) 220 000 Ar/mois (au lieu de 270 000) — avis Claude : favorable (aide le panier moyen ≈ 90 000 Ar)
+- **Corrections acceptées par Claude** : ≈ 10-15 présents par session en direct (pas 30-50) ; ≈ 4 abonnés par masterclass → **2 masterclass/mois** nécessaires ; charge réelle B2C ≈ 11 h/sem → ≈ 6-7 h/sem si l'assistant produits rédige supports et exercices (Lianiaina relit et répète ≈ 2 h/thème) ; total avec B2B ≈ 13-14 h/sem
+- **Points de vigilance Claude** : (1) 2 masterclass/mois × 150 inscrits = 300 inscrits/mois avec 100 000 Ar d'Ads → hypothèse non vérifiée, probablement optimiste ; (2) Lianiaina mobilisé tous les samedis (masterclass sem. 1 et 3 + Pass IA sem. 2 et 4), plus offre universitaires le samedi → risque de surcharge
+
 ## Décisions validées (05/12/2026)
 - **Objectif CA 2027 : 150 M Ar minimum** (≈ 12,5 M Ar/mois ≈ 330 inscriptions-modules/an à ≈ 450 000 Ar)
 - **Répartition CA : 60 % B2B / 40 % B2C**
