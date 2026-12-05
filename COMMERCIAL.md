@@ -106,7 +106,7 @@ Statut : **en construction** (questionnaire de cadrage lancé le 05/12/2026). Ri
 - Option : « Pass Data » Excel + Power BI groupé (prix à définir)
 
 ## Pass thématique — propositions de l'assistant produits (05/12/2026), en attente de Tiavina
-- **Créneaux** : Excel mardi 18 h 30 (sem. 1 et 3) · Power BI jeudi 18 h 30 (sem. 2 et 4) · IA samedi 9 h (sem. 2 et 4) ; thèmes février-juillet 2027 définis (fiche « 02 Fiche produit - Pass MDC » sur le PC de Tiavina)
+- **Créneaux (révisés)** : Excel mardi 18 h 30 (sem. 1 et 3) · Power BI jeudi 18 h 30 (sem. 2 et 4) · IA **mercredi** 18 h 30 (sem. 2 et 4) ; masterclass samedi 9 h (sem. 1) et mercredi 18 h 30 (sem. 3) → 1 seul samedi travaillé/mois, max 2 soirs/sem pour Lianiaina (récupération le lendemain à prévoir) ; thèmes février-juillet 2027 définis (fiche « 02 Fiche produit - Pass MDC » sur le PC de Tiavina)
 - Replays de toutes les sessions passées tant que l'abonnement est actif ; attestation de participation semestrielle ; Google Classroom (1 classe/Pass) + communauté WhatsApp
 - **Formules groupées** : Pass Data (Excel + Power BI) 150 000 Ar/mois (au lieu de 170 000) ; Pass Intégral (3 Pass) 220 000 Ar/mois (au lieu de 270 000) — avis Claude : favorable (aide le panier moyen ≈ 90 000 Ar)
 - **Corrections acceptées par Claude** : ≈ 10-15 présents par session en direct (pas 30-50) ; ≈ 4 abonnés par masterclass → **2 masterclass/mois** nécessaires ; charge réelle B2C ≈ 11 h/sem → ≈ 6-7 h/sem si l'assistant produits rédige supports et exercices (Lianiaina relit et répète ≈ 2 h/thème) ; total avec B2B ≈ 13-14 h/sem

@@ -39,10 +39,13 @@ Statut : **en construction** (questionnaire de cadrage lancé le 05/12/2026). Ri
 - Gratuit → prévoir plus d'inscrits (≈ 80 pour ≈ 25 présents [S]) et rappels WhatsApp J-1 et H-1
 
 ## Masterclass gratuites — format proposé par l'assistant produits (en attente de Tiavina)
-- 1 h 30 le samedi 9 h (sem. 1 et 3) ; 3 démos avec résultat visible, 10 min d'exercice, 10 min Pass + proposition « formation pour votre équipe, finançable FMFP »
+- 1 h 30, samedi 9 h (sem. 1) et mercredi 18 h 30 (sem. 3) ; janvier : samedis 16 et 30 ; 3 démos avec résultat visible, 10 min d'exercice, 10 min Pass + proposition « formation pour votre équipe, finançable FMFP »
 - IA « Faites travailler l'IA pour vous » · Excel « 3 astuces qui font gagner 1 h par jour » · Power BI « De votre fichier Excel à un tableau de bord en 30 min »
 - Relances WhatsApp : à l'inscription, J-3, veille 18 h (« répondez OUI »), H-1, 9 h 05 ; kit PDF réservé aux présents ; pas de replay public
 - Objectifs par masterclass : 150 inscrits, 40 présents, ≈ 4 abonnés, 2 pistes B2B
+- Mesure dès le 16/01 : question « Comment nous avez-vous connus ? » → coût par inscrit et par présent
+- Diffusion gratuite : 5-10 groupes Facebook (emploi, entrepreneuriat, étudiants), WhatsApp, LinkedIn MDC et Tiavina, anciens apprenants ayant donné leur accord, partenaires ; lien de parrainage
+- Point après 2 masterclass : si coût par inscrit trop élevé → 1 masterclass/mois avec plus d'Ads, ou objectif d'abonnés revu
 - Calendrier proposé : IA 16/01, Excel 30/01, Power BI en février, puis rotation (remplace les webinaires du plan de novembre)
 
 ## Masterclass IA — proposition conjointe initiale (05/12/2026), remplacée en partie
