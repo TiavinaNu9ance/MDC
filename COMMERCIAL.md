@@ -77,6 +77,21 @@ Statut : **en construction** (questionnaire de cadrage lancé le 05/12/2026). Ri
 - **Écart d'objectif** : plan de novembre 2026 (sur le PC de Tiavina) = 100 M Ar en 2027, plancher ≈ 78 M, seuil ≈ 51-55 M/an ; Tiavina a dit 150 M le 05/12 → confirmation demandée.
 - **Coût visio** (Meet/Zoom) : 60 000 à 80 000 Ar/mois en plus → à valider.
 
+## Plan de novembre 2026 (résumé transmis par l'assistant produits, fichiers du 09/11/2026 sur le PC de Tiavina) [V selon source]
+- **Diagnostic janv.–oct. 2026** : CA facturé ≈ 39,3 M Ar (≈ 3,9 M/mois) ; top 3 clients = 93 % (Aigle d'Or 47 %, groupe RAJABALI/Novotel/EDEN 31 %, Arbiochem 14 %) ; Excel ≈ 78 %, Power BI ≈ 22 %, 0 facture IA/conseil ; acquisition 100 % réseau du CEO ; levier n°1 = FMFP (saison des plans de formation déc.–févr.)
+- **Pipeline** : RAJABALI Excel 29 pax ≈ 9,5 M, PILATEX ≈ 2,2 M (relance prévue avant le 15/12) ; WHH ≈ 18,3 M à relancer ; Helios ≈ 33,5 M (facturé sur 2026)
+- **Objectif du plan** : 100 M Ar en 2027 (plancher ≈ 78 M) ; jalon ≥ 42 M facturés janv.–mai 2027 ; pipeline > 40 M en permanence. Mix : clients actuels 6 × 7 M, nouveaux grands comptes FMFP 5 × 6 M, ONG/AO 1 × 18 M, PME/inter/individuels 10 × 1 M ; ≈ 42 RDV découverte/an ; ≈ 285 h de formation/an
+- **Hypothèses de coûts** : impôts 25 % du CA [S, à vérifier], coûts non refacturés 5 %, marketing 150 000 Ar/mois, charges sociales ≈ 18 % si déclaré ; point mort 50,6 à 69,4 M/an selon scénarios (recrutement d'un formateur SALARIÉ début 2027 prévu)
+- **Objectifs au 31/05/2027** : 8 nouveaux clients (dont 2 ONG/bailleurs) ; 1er client < 30 % du CA ; pipeline ≥ 40 M sur ≥ 12 affaires ; 20 propositions ; 300 contacts mailing, 300 abonnés LinkedIn, 500 Facebook ; 150 inscrits webinaires ; 30 leads entrants
+- **Cibles** : clients actuels (montée Power BI / IA) ; grandes entreprises cotisantes FMFP (offre « Plan de formation data 2027 financé FMFP » + diagnostic gratuit) ; textile / zone franche ; ONG / bailleurs ; BPO
+- **Prospection** : 40 comptes cibles ; appel → e-mail + kit FMFP → LinkedIn → RDV ; 10 appels + 5 e-mails/sem ; 4 RDV/mois ; revue pipeline le lundi ; veille AO hebdo (4 soumissions) ; partenariats : 1 fin février, 3 en mai
+- **Sortie du CEO de l'animation** : 0 h au 31/05/2027 ; Tiavina = stratégie, comptes > 10 M, AO, partenariats ; certification des formateurs en 4 étapes ; rituels : point lundi, validation vendredi, revue mensuelle, journée stratégique trimestrielle
+
+## Écarts à arbitrer avec Tiavina
+- Objectif 2027 : 100 M (plan nov.) vs 150 M (Tiavina 05/12) ; B2C 40 % vs ≈ 10 % implicite dans le plan
+- Recrutement : formateur salarié début 2027 (plan nov.) vs vacataire au-delà de 6 sessions/mois (validé 05/12)
+- Seuil de rentabilité : 3,5 M/mois (calcul Claude, hors impôts) vs ≥ 5 M/mois si impôts 25 % + 5 % de coûts → à recalculer avec le vrai taux d'impôt
+
 ## Décisions validées (05/12/2026)
 - **Objectif CA 2027 : 150 M Ar minimum** (≈ 12,5 M Ar/mois ≈ 330 inscriptions-modules/an à ≈ 450 000 Ar)
 - **Répartition CA : 60 % B2B / 40 % B2C**

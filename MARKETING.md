@@ -38,6 +38,11 @@ Statut : **en construction** (questionnaire de cadrage lancé le 05/12/2026). Ri
 - Objectif : 40 inscrits, 25 présents, 15 % qui passent au Pass
 - **Calendrier proposé** : Ads à partir du lun. 4 janv. 2027 · masterclass sam. 16 janv. et sam. 30 janv. · cohorte 1 du Pass IA semaine du lun. 1er févr.
 
+## Plan marketing de novembre 2026 (résumé, PC de Tiavina)
+- LinkedIn 3 posts/sem (astuce Excel/Power BI, cas client, IA au bureau, coulisses) ; Facebook 2 posts/sem ; newsletter HubSpot toutes les 2 semaines dès le 08/12 ; séquence de 3 e-mails « Plan 2027 » pour les DRH ; page FMFP sur le site fin décembre ; calendrier inter-entreprises en janvier
+- Webinaires gratuits 45 min : 17/12, 21/01, 18/02, 18/03, 22/04, 20/05 → **conflit** : le 21/01 tombe entre les masterclass du 16/01 et du 30/01 (fusion ou décalage à arbitrer)
+- Budget : 100 000 à 250 000 Ar/mois (Ads 50 000 à 100 000) ; passer à 200 000-250 000 quand CA > 6 M/mois
+
 ## Décisions validées (05/12/2026)
 - **Ads uniquement sur Facebook** (Instagram écarté : cibles peu présentes) ; budget 100 000 Ar/mois ; **lancement en janvier 2027**
 - **LinkedIn en organique** pour le B2B (page existante)
