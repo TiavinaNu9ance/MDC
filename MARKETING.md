@@ -30,7 +30,7 @@ Statut : **en construction** (questionnaire de cadrage lancé le 05/12/2026). Ri
 
 ## Points en attente
 - Analyse des concurrents (pages Facebook Numerika, Tia Xcel) et de nos pages : reportée par Tiavina
-- Autres charges mensuelles, minimum de participants en ligne, offre d'appel pour les Ads de janvier
+- Offre d'appel **validée sur le principe** (à mettre en place avant les ventes) ; format proposé : masterclass IA en ligne 1 h 30, gratuite ou 10 000 Ar, inscription via formulaire/WhatsApp, puis proposition du Pass IA → choix en attente
 
 ## Décisions validées (05/12/2026)
 - **Ads uniquement sur Facebook** (Instagram écarté : cibles peu présentes) ; budget 100 000 Ar/mois ; **lancement en janvier 2027**

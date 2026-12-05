@@ -27,7 +27,7 @@ Statut : **en construction** (questionnaire de cadrage lancé le 05/12/2026). Ri
 - Capacité : 2 sessions de **15 h** par semaine max (= 30 h/sem) pour Lianiaina
 - Temps Tiavina : matinées pour MDC ; après-midi : prospection et tâches sans déplacement (légères)
 - Lianiaina : 100 % MDC (formation + commercial)
-- Charges fixes connues ≈ 0,9 M Ar/mois (personnel ≈ 0,8 M Ar + prime sur clients apportés, Ads 0,1 M Ar) ; autres charges : [?]
+- **Charges fixes ≈ 3,5 M Ar/mois (≈ 42 M Ar/an)** : rémunérations ≈ 2,8 M Ar (dont rémunération souhaitée de Tiavina, à aligner sur les objectifs), internet 0,3 M Ar, outils 0,3 M Ar, Ads 0,1 M Ar [V] ; + variables : primes clients, déplacements, impôt synthétique (taux : [?])
 - Anciens clients : tous à relancer ; HubSpot pas à jour
 - Liste anciens apprenants : > 100 contacts, **sans consentement** pour recevoir des e-mails
 - Étudiants : **universitaires uniquement**, vacances scolaires et samedis ; format selon inscriptions
@@ -56,6 +56,19 @@ Statut : **en construction** (questionnaire de cadrage lancé le 05/12/2026). Ri
 
 ## Propositions de Claude — en attente de validation
 - **Paiement échelonné B2C** (prix inchangés) : paiement en 2-3 fois via MVola, accès à la partie suivante conditionné au paiement ; option « pass » mensuel par parcours. Calibrage détaillé → assistant produits.
+
+## Propositions du 05/12/2026 (bloc 4) — en attente de validation
+- **Seuil de rentabilité** : 3,5 M Ar/mois de CA ; objectif 12,5 M Ar/mois laisse ≈ 9 M Ar/mois pour primes, déplacements, impôt, trésorerie et recrutement.
+- **Plan mensuel type** : B2B 7,5 M Ar (≈ 2 sessions intra de ~8-10 pax) + B2C 5 M Ar (abonnements) → ≈ 4 sessions/mois, sous la capacité de 5-6.
+- **Sessions en ligne** : ouverture à partir de 4 participants, cible 6-8, maximum 12 ; en dessous de 4 → report ou fusion.
+- **Abonnement B2C « Pass MDC »** (remplace le paiement en 3 tranches ; total ≈ prix catalogue) :
+  - Pass Excel 150 000 Ar/mois · 4 niveaux en 8 mois (total 1,2 M Ar)
+  - Pass Power BI 225 000 Ar/mois · 4 niveaux en 8 mois (total 1,8 M Ar)
+  - Pass IA 270 000 Ar/mois · 3 niveaux en 6 mois (total ≈ 1,6 M Ar)
+  - Rythme : 1 niveau tous les 2 mois ≈ 2 h/sem en ligne (soir ou samedi) + replays + groupe WhatsApp
+  - Règles : paiement MVola avant le 5 du mois ; accès suspendu si impayé ; engagement minimum 2 mois (1 niveau) ; attestation par niveau (niveau payé + présence ≥ 80 %)
+  - Charges en plus : suivi des paiements, abandons, outil d'accès/replays, animation du groupe → détail avec l'assistant produits
+  - Potentiel : 3 cohortes × 10 abonnés ≈ 6 M Ar/mois récurrents pour ≈ 6 h/sem de Lianiaina
 
 ## Décisions validées (05/12/2026)
 - **Objectif CA 2027 : 150 M Ar minimum** (≈ 12,5 M Ar/mois ≈ 330 inscriptions-modules/an à ≈ 450 000 Ar)
