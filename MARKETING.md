@@ -32,6 +32,12 @@ Statut : **en construction** (questionnaire de cadrage lancé le 05/12/2026). Ri
 - Analyse des concurrents (pages Facebook Numerika, Tia Xcel) et de nos pages : reportée par Tiavina
 - Offre d'appel **validée sur le principe** (à mettre en place avant les ventes) ; format proposé : masterclass IA en ligne 1 h 30, gratuite ou 10 000 Ar, inscription via formulaire/WhatsApp, puis proposition du Pass IA → choix en attente
 
+## Masterclass IA — proposition conjointe (05/12/2026), en attente de Tiavina
+- **10 000 Ar par MVola**, déduits du 1er mois du Pass si inscription sous 7 jours
+- Déroulé 1 h 30 : méthode Rôle / Contexte / Tâche / Format, 3 démos en direct, essai par les participants, 10 min de présentation du Pass ; kit PDF de 10 prompts offert
+- Objectif : 40 inscrits, 25 présents, 15 % qui passent au Pass
+- **Calendrier proposé** : Ads à partir du lun. 4 janv. 2027 · masterclass sam. 16 janv. et sam. 30 janv. · cohorte 1 du Pass IA semaine du lun. 1er févr.
+
 ## Décisions validées (05/12/2026)
 - **Ads uniquement sur Facebook** (Instagram écarté : cibles peu présentes) ; budget 100 000 Ar/mois ; **lancement en janvier 2027**
 - **LinkedIn en organique** pour le B2B (page existante)

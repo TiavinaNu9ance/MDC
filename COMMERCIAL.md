@@ -70,6 +70,13 @@ Statut : **en construction** (questionnaire de cadrage lancé le 05/12/2026). Ri
   - Charges en plus : suivi des paiements, abandons, outil d'accès/replays, animation du groupe → détail avec l'assistant produits
   - Potentiel : 3 cohortes × 10 abonnés ≈ 6 M Ar/mois récurrents pour ≈ 6 h/sem de Lianiaina
 
+## Retour de l'assistant produits (05/12/2026) — en attente de Tiavina
+- **Prix Pass** : ma grille (≈ prix packs) jugée incohérente (simple étalement ; N1 IA revenait à 540 000 Ar vs 400 000 au catalogue). Contre-proposition, soutenue par Claude : **Pass IA 150 000 Ar/mois (900 000 total), Excel 100 000 (800 000), Power BI 150 000 (1,2 M)** ; réservé aux particuliers payant eux-mêmes ; B2B reste au catalogue. Présenté comme produit distinct (en ligne, groupe, soir, sans sur-mesure) car Tiavina ne veut pas modifier les prix catalogue.
+- **Format Pass IA** : niveau = 8 semaines (7 séances de 2 h + 1 semaine de rattrapage) ; 4 / 6-8 / 12 participants ; N3 B2C « métier & entrepreneuriat » ; MVP Google Classroom + WhatsApp + suivi MVola ; 1re cohorte semaine du 1er février 2027 ; plateforme client cadrée en mars 2027.
+- **Capacité** : avec Pass à 150 000 Ar → ≈ 33 abonnés pour 5 M Ar/mois (4-5 cohortes, 8-10 h/sem) ; + B2B ≈ 7 h/sem (calcul Claude) → 15-17 h/sem, sous la cible de 20 h.
+- **Écart d'objectif** : plan de novembre 2026 (sur le PC de Tiavina) = 100 M Ar en 2027, plancher ≈ 78 M, seuil ≈ 51-55 M/an ; Tiavina a dit 150 M le 05/12 → confirmation demandée.
+- **Coût visio** (Meet/Zoom) : 60 000 à 80 000 Ar/mois en plus → à valider.
+
 ## Décisions validées (05/12/2026)
 - **Objectif CA 2027 : 150 M Ar minimum** (≈ 12,5 M Ar/mois ≈ 330 inscriptions-modules/an à ≈ 450 000 Ar)
 - **Répartition CA : 60 % B2B / 40 % B2C**
