@@ -36,15 +36,18 @@ Dernière mise à jour : 06/12/2026. [S] = supposé / non vérifié.
 
 ## Segments
 - **B2B** : grandes entreprises, anciens clients, petites entreprises — méthode de prospection : à définir
-- **Universités (très important pour Tiavina)** : offres Excel et Power BI **fractionnées en modules courts**, proposées aux universités pour préparer les étudiants au monde du travail
+- **Universités (très important pour Tiavina)** : **enseignements dans les universités intéressées** — offres Excel et Power BI **fractionnées en modules courts** pour préparer les étudiants au monde du travail
+- **Formations du samedi pour universitaires** : axe distinct, encore à étudier
 - **Particuliers** : **Pass MDC** (formation catalogue seulement à la demande du client)
 
 ## Pass MDC (particuliers)
 - Prix : **Excel 70 000 Ar/mois · Power BI 100 000 Ar/mois · IA 100 000 Ar/mois**
 - Formules groupées validées : **Pass Data (Excel + Power BI) 150 000 Ar · Pass Intégral (3 Pass) 220 000 Ar**
-- **1 Pass d'un mois = accès à 4 sessions dans le mois** ; sessions thématiques, **2 h max**
-- **Calendrier publié à M-2** avant le mois concerné
-- Démarrage : **sessions le samedi** au début, puis mardi (Excel), mercredi (IA), jeudi (Power BI) **à 19 h**
+- **Chaque Pass = exactement 4 séances par mois** (ni moins, ni plus) ; séances thématiques, **2 h max** ; « petites surprises » ajoutées au fil de l'eau
+- **Tous les Pass tournent chaque mois** ; **1re séance de chaque Pass le samedi**, à des heures différentes ; les 3 autres en semaine à 19 h, **jamais 2 Pass différents le même jour de semaine** (ex. mardi Excel, mercredi IA, jeudi Power BI)
+- **Démarrage des Pass : mars 2027** (validé)
+- **Calendrier publié à M-2** : début janvier pour mars, début février pour avril, etc. (validé)
+- **Tiavina peut animer des séances du samedi** pour alléger Lianiaina
 - Session en ligne ouverte à partir de **4 participants** (cible 6-8, max 12) → planifier l'acquisition pour garantir les premiers inscrits
 - Replays tant que l'abonnement est actif ; paiement MVola avant le 5 du mois ; accès suspendu si impayé [proposé]
 
