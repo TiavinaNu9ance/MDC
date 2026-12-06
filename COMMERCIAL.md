@@ -48,6 +48,8 @@ Dernière mise à jour : 06/12/2026. [S] = supposé / non vérifié.
 - **Démarrage des Pass : mars 2027** (validé)
 - **Calendrier publié à M-2** : début janvier pour mars, début février pour avril, etc. (validé)
 - **Tiavina peut animer des séances du samedi** pour alléger Lianiaina
+- **Modèle de planning validé** : 1er samedi du mois → **Excel 10 h-12 h · IA 13 h-15 h · Power BI 16 h-18 h** ; puis Excel le mardi, IA le mercredi, Power BI le jeudi à 19 h (semaines 2 à 4). Mars 2027 : sam. 6 ; mar. 9/16/23 ; mer. 10/17/24 ; jeu. 11/18/25
+- Mai 2027 : 1er samedi = 1er mai (fête du Travail) → démarrage proposé le sam. 8 mai [à valider]
 - Session en ligne ouverte à partir de **4 participants** (cible 6-8, max 12) → planifier l'acquisition pour garantir les premiers inscrits
 - Replays tant que l'abonnement est actif ; paiement MVola avant le 5 du mois ; accès suspendu si impayé [proposé]
 

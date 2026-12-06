@@ -12,7 +12,8 @@ Dernière mise à jour : 06/12/2026. [S] = supposé / non vérifié.
 - **Ads uniquement sur Facebook**, 100 000 Ar/mois, **à partir de janvier 2027** ; Instagram écarté
 - **LinkedIn en organique** pour le B2B ; pages Facebook et LinkedIn existantes ; site pas encore en ligne
 - Message IA : **« Faites travailler l'IA pour vous »** ; Excel / Power BI : résultats concrets (livrable de synthèse)
-- **Masterclass gratuites**, une par format (IA, Excel, Power BI) **tous les 2 mois** ; dates à définir
+- **Masterclass gratuites**, une par format (IA, Excel, Power BI) **tous les 2 mois**, **jamais le 1er samedi du mois** (réservé au démarrage des Pass)
+- Calendrier proposé (en attente) : IA sam. 16/01 · Excel sam. 13/02 · Power BI sam. 27/02 · IA sam. 20/03 · Excel sam. 10/04 · Power BI sam. 15/05
 - **Visio payante** validée
 - **Consentement** : message unique de demande d'accord aux anciens apprenants (> 100 contacts) avant tout e-mailing (loi malgache sur les données personnelles n° 2014-038 [S], à vérifier)
 
@@ -24,4 +25,4 @@ Dernière mise à jour : 06/12/2026. [S] = supposé / non vérifié.
 - Vigilance : volume d'inscrits avec 100 000 Ar d'Ads non vérifié
 
 ## À définir
-- Dates des masterclass ; objectifs marketing chiffrés ; personas ; concurrents ; présence en ligne et site
+- Validation du calendrier des masterclass ; objectifs marketing chiffrés ; personas ; concurrents ; présence en ligne et site
