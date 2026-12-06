@@ -65,7 +65,7 @@ Claude est **responsable de toutes les stratégies marketing et commerciales** d
 
 ### Conditions commerciales
 - Paiement inchangé : en général 70 % avant / 30 % après la formation (exceptions possibles) ; virement ou MVola (particuliers) [V]
-- **Contrats B2B** : 70 % au plus tard 15 j avant le début, 30 % après, attestation après solde [V] ; pas de contrat pour les particuliers [V]
+- **Contrats B2B** : 70 % au plus tard 15 j avant le début, 30 % après, attestation après solde [V] ; pas de contrat pour les particuliers [V] ; particuliers → Pass MDC
 
 ### Clients
 - À définir avec les stratégies marketing et commerciale [?]
@@ -80,8 +80,8 @@ Claude est **responsable de toutes les stratégies marketing et commerciales** d
 ### Présence en ligne
 - À définir [?] — recherche web du 01/12/2026 : aucun résultat pour « Madagascar Data Camp » ni « datacamp.business » [V]
 
-## Points à traiter / rappeler [?]
-- Catalogue 2027 (à rappeler)
-- Contraintes de l'équipe
-- Contrats clients
-- Cibles, concurrents, présence en ligne → dans les stratégies
+## Rappels à faire à Tiavina
+- Liste des thèmes du Pass (proposée par l'assistant produits) à revoir
+- Voir avec Lianiaina la rédaction des supports par l'assistant produits
+- Catalogue 2027 à mettre à jour
+- Modèle de contrat B2B à rédiger
