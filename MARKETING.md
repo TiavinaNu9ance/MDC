@@ -24,11 +24,18 @@ Dernière mise à jour : 06/12/2026. [S] = supposé / non vérifié.
 - Mesure : « Comment nous avez-vous connus ? » → coût par inscrit / présent ; diffusion gratuite en complément (groupes Facebook, WhatsApp, LinkedIn, parrainage)
 - Vigilance : volume d'inscrits avec 100 000 Ar d'Ads non vérifié
 
-## Temps forts retenus 2027 (validé 06/12) : Indépendance, Black Friday, Cyber Monday — opérations spéciales à définir
-- Propositions Claude (en attente) :
+## Temps forts retenus 2027 (validé 06/12) : Indépendance, Black Friday, Cyber Monday
+- **Principes des opérations validés (06/12)** ; offres chiffrées à définir :
   - **Indépendance (sam. 26/06)** : « Semaine de l'indépendance numérique » lun. 21 → ven. 25/06 (1 défi gratuit/jour Excel, Power BI, IA sur Facebook/WhatsApp), offre spéciale sur les Pass de juillet ; pas de direct le 26 (jour férié). Calendrier de juillet publié début mai.
   - **Black Friday (ven. 26/11) → Cyber Monday (lun. 29/11)** : « Black Data Week » lun. 22 → lun. 29/11 ; offre phare : Pass payés d'avance sur 3 mois à prix réduit (ex. 3 mois de Pass Intégral au prix de 2, à valider) pour démarrer en janvier ; Cyber Monday = dernière chance en ligne. Préparation dès septembre.
-- **Signature propre à MDC** : demandée par Tiavina — type à préciser (signature de marque / signature e-mail)
+- **Signature MDC** = élément distinctif des **offres** face aux concurrents (précisé par Tiavina 06/12). Propositions Claude (en attente) :
+  1. **1 formation = 1 livrable concret** (déjà validé pour Excel / Power BI, à étendre à l'IA)
+  2. **IA intégrée dans chaque formation Excel et Power BI** (« Excel / Power BI augmentés par l'IA »)
+  3. **Suivi 30 jours après la formation** (questions par WhatsApp au formateur, formalisé)
+  4. **Garantie « on revient »** : 1 séance de 2 h offerte si le participant n'est pas autonome sur son livrable
+  5. **Passeport compétences MDC** : niveaux et livrables validés, montrables à un employeur (lien universités et plateforme client)
+  - Phrase de signature proposée : « Vous repartez avec un résultat, pas juste une attestation. »
+  - À confirmer par l'analyse des concurrents (reportée)
 
 ## Autres temps forts 2027 (non retenus pour l'instant)
 - Black Friday **ven. 26/11/2027** · Cyber Monday **lun. 29/11/2027** · 11.11 jeu. 11/11
