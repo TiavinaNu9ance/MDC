@@ -50,9 +50,24 @@ Dernière mise à jour : 06/12/2026. [S] = supposé / non vérifié.
 - **Tiavina peut animer des séances du samedi** pour alléger Lianiaina
 - **Modèle de planning validé** : 1er samedi du mois → **Excel 10 h-12 h · IA 13 h-15 h · Power BI 16 h-18 h** ; puis Excel le mardi, IA le mercredi, Power BI le jeudi à 19 h (semaines 2 à 4). Mars 2027 : sam. 6 ; mar. 9/16/23 ; mer. 10/17/24 ; jeu. 11/18/25
 - Mai 2027 : 1er samedi = 1er mai (fête du Travail) → démarrage le **sam. 8 mai** (validé 06/12)
-- Session en ligne ouverte à partir de **4 participants** (cible 6-8, max 12) → planifier l'acquisition pour garantir les premiers inscrits
-- **Paiement (validé 06/12)** : Mobile Money, pendant le mois M-1, au plus tard le 5 — échéance exacte à préciser (le 1er samedi tombe parfois avant le 5 : 3/04, 5/06, 3/07, 2/10, 4/12)
+- **Toutes les sessions sont maintenues, quel que soit le nombre d'inscrits** (validé 06/12) ; cible 6-8, max 12
+- **Jours fériés** : caler chaque calendrier sur les jours fériés (validé 06/12). Vérifié 2027 : aucun conflit avec les fériés fixes ni Pâques / Ascension / Pentecôte (29/03, 06/05, 17/05). Aïd el-Fitr (≈ 9-10/03/2027 [S]) et Aïd el-Kebir (≈ 16/05 [S]) : statut férié à Madagascar et dates à vérifier (mar. 9 / mer. 10 mars concernés)
+- **Thèmes — cycle 1 validé (06/12)** (chaque séance autonome, 4e séance = Projet MDC) :
+  - Excel : tableaux propres, tri, filtres · formules essentielles (SOMME.SI, NB.SI, SI) · RECHERCHEV / INDEX-EQUIV (pas RECHERCHEX : versions 2016/2019) · Projet MDC : suivi de budget
+  - Power BI : d'Excel à Power BI, premier rapport · Power Query · visuels et mise en page · Projet MDC : tableau de bord ventes
+  - IA (outils gratuits) : bons prompts · IA pour rédiger (e-mails, CV, comptes rendus) · chercher, résumer, vérifier les sources · Projet MDC : kit de prompts personnel
+  - Cycles suivants : à définir selon l'évolution du marché
+- **Paiement (validé 06/12)** : Mobile Money, pendant le mois M-1, **au plus tard le 25 du mois précédent**
 - Replays tant que l'abonnement est actif ; accès suspendu si impayé [proposé]
+
+## Acquisition des premiers inscrits (validé 06/12)
+- Début janvier : message d'accord aux anciens apprenants → calendrier de mars + préinscription WhatsApp
+- **Offre Fondateurs** : 10 premiers inscrits par Pass → -20 % sur le 1er mois + prix garanti toute l'année 2027
+- Fin de chaque masterclass : offre Fondateurs valable 72 h pour les présents
+- Ads Facebook dédiées aux inscriptions masterclass (IA en janvier, Excel + Power BI en février)
+- Lianiaina : associations d'étudiants et groupes universitaires ; Tiavina : posts LinkedIn personnels
+- **Parrainage en continu** : remise sur le mois suivant pour le parrain (montant à définir)
+- **Pass offert par l'employeur** (anciens clients B2B) : à étudier
 
 ## Contrats
 - **B2B uniquement** : convention signée ; 70 % au plus tard 15 jours avant le début ; 30 % après ; attestation remise après paiement des 30 %
@@ -60,4 +75,4 @@ Dernière mise à jour : 06/12/2026. [S] = supposé / non vérifié.
 - Modèle de contrat : **à rédiger** (rappel)
 
 ## À définir
-- Offre universités détaillée (enseignements + formations du samedi) ; prospection B2B et petites entreprises ; fidélisation ; échéance exacte du paiement Pass ; acquisition des premiers inscrits (proposition 06/12) ; concurrents et présence en ligne (plus tard)
+- Offre universités détaillée (enseignements + formations du samedi) ; prospection B2B et petites entreprises ; fidélisation ; Pass offert par l'employeur (à étudier) ; montant de la remise parrainage ; concurrents et présence en ligne (plus tard)

@@ -26,7 +26,7 @@ Dernière mise à jour : 06/12/2026. [S] = supposé / non vérifié.
 
 ## Temps forts retenus 2027 (validé 06/12) : Indépendance, Black Friday, Cyber Monday
 - **Principes des opérations validés (06/12)** :
-  - **Indépendance (sam. 26/06)** : « Semaine de l'indépendance numérique » lun. 21 → ven. 25/06 (1 défi gratuit/jour Excel, Power BI, IA sur Facebook/WhatsApp), **remise sur les Pass de juillet (validé 06/12, taux à définir)** ; pas de direct le 26 (jour férié). Calendrier de juillet publié début mai.
+  - **Indépendance (sam. 26/06)** : « Semaine de l'indépendance numérique » lun. 21 → ven. 25/06 (1 défi gratuit/jour Excel, Power BI, IA sur Facebook/WhatsApp), **-20 % sur le 1er mois des Pass de juillet (validé 06/12)** ; pas de direct le 26 (jour férié). Calendrier de juillet publié début mai.
   - **Black Friday (ven. 26/11) → Cyber Monday (lun. 29/11)** : « Black Data Week » lun. 22 → lun. 29/11 ; offre phare : Pass payés d'avance sur 3 mois à prix réduit **3 mois de Pass Intégral au prix de 2 (validé 06/12)** pour démarrer en janvier ; Cyber Monday = dernière chance en ligne. Préparation dès septembre.
 - **Signature MDC** = élément distinctif des **offres** face aux concurrents (décisions Tiavina 06/12) :
   1. **1 formation = 1 livrable concret** — **validé** (Excel, Power BI, et IA)
@@ -34,6 +34,7 @@ Dernière mise à jour : 06/12/2026. [S] = supposé / non vérifié.
   3. **Suivi après formation** — **validé** : **30 jours pour les particuliers, 1 an pour les entreprises**
   4. Garantie « on revient » — **refusée** (niveaux des participants trop variés)
   5. **Passeport compétences MDC** — bonne idée, informations publiques pour les employeurs si besoin — **à étudier**
+  - **Noms des offres validés (06/12)** : livrable = **« Projet MDC »** · suivi = **« Suivi MDC+ »** · **« Passeport MDC »** ; dépôt OMAPI : non décidé (coût/délais [?])
   - **Phrase de signature validée (06/12)** : « Vous repartez avec un résultat, pas juste une attestation. »
   - **Concurrence** : selon Tiavina, aucun concurrent ne propose une offre comme celle-ci → **MDC est le premier et doit le rester** (lancer vite, nommer et marquer les offres)
 
@@ -42,4 +43,4 @@ Dernière mise à jour : 06/12/2026. [S] = supposé / non vérifié.
 - Contrainte : calendrier des Pass publié à M-2 → offre Black Friday à préparer dès septembre (calendrier de décembre publié début octobre)
 
 ## À définir
-- Objectifs marketing chiffrés ; personas (profil type de chaque cible) ; taux de remise Indépendance ; noms des offres signature (expliqué 06/12) ; IA dans les formations ; Passeport compétences ; concurrents ; présence en ligne et site
+- Objectifs marketing chiffrés ; personas (profil type de chaque cible) ; IA dans les formations ; Passeport compétences ; concurrents ; présence en ligne et site

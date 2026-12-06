@@ -81,7 +81,6 @@ Claude est **responsable de toutes les stratégies marketing et commerciales** d
 - À définir [?] — recherche web du 01/12/2026 : aucun résultat pour « Madagascar Data Camp » ni « datacamp.business » [V]
 
 ## Rappels à faire à Tiavina
-- Liste des thèmes du Pass (proposée par l'assistant produits) à revoir
 - Voir avec Lianiaina la rédaction des supports par l'assistant produits
 - Catalogue 2027 à mettre à jour
 - Modèle de contrat B2B à rédiger
