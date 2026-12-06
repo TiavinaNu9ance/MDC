@@ -51,7 +51,7 @@ Dernière mise à jour : 06/12/2026. [S] = supposé / non vérifié.
 - **Modèle de planning validé** : 1er samedi du mois → **Excel 10 h-12 h · IA 13 h-15 h · Power BI 16 h-18 h** ; puis Excel le mardi, IA le mercredi, Power BI le jeudi à 19 h (semaines 2 à 4). Mars 2027 : sam. 6 ; mar. 9/16/23 ; mer. 10/17/24 ; jeu. 11/18/25
 - Mai 2027 : 1er samedi = 1er mai (fête du Travail) → démarrage le **sam. 8 mai** (validé 06/12)
 - **Toutes les sessions sont maintenues, quel que soit le nombre d'inscrits** (validé 06/12) ; cible 6-8, max 12
-- **Jours fériés** : caler chaque calendrier sur les jours fériés (validé 06/12). Vérifié 2027 : aucun conflit avec les fériés fixes ni Pâques / Ascension / Pentecôte (29/03, 06/05, 17/05). Aïd el-Fitr (≈ 9-10/03/2027 [S]) et Aïd el-Kebir (≈ 16/05 [S]) : statut férié à Madagascar et dates à vérifier (mar. 9 / mer. 10 mars concernés)
+- **Jours fériés** : caler chaque calendrier sur les jours fériés (validé 06/12). Vérifié 2027 : aucun conflit avec les fériés fixes ni Pâques / Ascension / Pentecôte (29/03, 06/05, 17/05). Aïd el-Fitr / Aïd el-Kebir : dates connues quelques semaines avant et statut férié 2027 incertain (Tiavina 06/12) → vérifier à chaque publication de calendrier (M-2) et décaler la séance si besoin
 - **Thèmes — cycle 1 validé (06/12)** (chaque séance autonome, 4e séance = Projet MDC) :
   - Excel : tableaux propres, tri, filtres · formules essentielles (SOMME.SI, NB.SI, SI) · RECHERCHEV / INDEX-EQUIV (pas RECHERCHEX : versions 2016/2019) · Projet MDC : suivi de budget
   - Power BI : d'Excel à Power BI, premier rapport · Power Query · visuels et mise en page · Projet MDC : tableau de bord ventes
@@ -66,7 +66,7 @@ Dernière mise à jour : 06/12/2026. [S] = supposé / non vérifié.
 - Fin de chaque masterclass : offre Fondateurs valable 72 h pour les présents
 - Ads Facebook dédiées aux inscriptions masterclass (IA en janvier, Excel + Power BI en février)
 - Lianiaina : associations d'étudiants et groupes universitaires ; Tiavina : posts LinkedIn personnels
-- **Parrainage en continu** : remise sur le mois suivant pour le parrain (montant à définir)
+- **Parrainage en continu** : **-10 % sur le mois suivant** pour le parrain (validé 06/12)
 - **Pass offert par l'employeur** (anciens clients B2B) : à étudier
 
 ## Contrats
@@ -75,4 +75,4 @@ Dernière mise à jour : 06/12/2026. [S] = supposé / non vérifié.
 - Modèle de contrat : **à rédiger** (rappel)
 
 ## À définir
-- Offre universités détaillée (enseignements + formations du samedi) ; prospection B2B et petites entreprises ; fidélisation ; Pass offert par l'employeur (à étudier) ; montant de la remise parrainage ; concurrents et présence en ligne (plus tard)
+- Offre universités détaillée (enseignements + formations du samedi) ; prospection B2B et petites entreprises ; fidélisation ; Pass offert par l'employeur (à étudier) ; concurrents et présence en ligne (plus tard)

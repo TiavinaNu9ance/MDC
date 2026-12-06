@@ -34,7 +34,7 @@ Dernière mise à jour : 06/12/2026. [S] = supposé / non vérifié.
   3. **Suivi après formation** — **validé** : **30 jours pour les particuliers, 1 an pour les entreprises**
   4. Garantie « on revient » — **refusée** (niveaux des participants trop variés)
   5. **Passeport compétences MDC** — bonne idée, informations publiques pour les employeurs si besoin — **à étudier**
-  - **Noms des offres validés (06/12)** : livrable = **« Projet MDC »** · suivi = **« Suivi MDC+ »** · **« Passeport MDC »** ; dépôt OMAPI : non décidé (coût/délais [?])
+  - **Noms des offres validés (06/12)** : livrable = **« Projet MDC »** · suivi = **« Suivi MDC+ »** · **« Passeport MDC »** ; dépôt OMAPI : pas pour le moment (Tiavina 06/12)
   - **Phrase de signature validée (06/12)** : « Vous repartez avec un résultat, pas juste une attestation. »
   - **Concurrence** : selon Tiavina, aucun concurrent ne propose une offre comme celle-ci → **MDC est le premier et doit le rester** (lancer vite, nommer et marquer les offres)
 
