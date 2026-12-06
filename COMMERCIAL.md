@@ -51,7 +51,8 @@ Dernière mise à jour : 06/12/2026. [S] = supposé / non vérifié.
 - **Modèle de planning validé** : 1er samedi du mois → **Excel 10 h-12 h · IA 13 h-15 h · Power BI 16 h-18 h** ; puis Excel le mardi, IA le mercredi, Power BI le jeudi à 19 h (semaines 2 à 4). Mars 2027 : sam. 6 ; mar. 9/16/23 ; mer. 10/17/24 ; jeu. 11/18/25
 - Mai 2027 : 1er samedi = 1er mai (fête du Travail) → démarrage le **sam. 8 mai** (validé 06/12)
 - Session en ligne ouverte à partir de **4 participants** (cible 6-8, max 12) → planifier l'acquisition pour garantir les premiers inscrits
-- Replays tant que l'abonnement est actif ; paiement MVola avant le 5 du mois ; accès suspendu si impayé [proposé]
+- **Paiement (validé 06/12)** : Mobile Money, pendant le mois M-1, au plus tard le 5 — échéance exacte à préciser (le 1er samedi tombe parfois avant le 5 : 3/04, 5/06, 3/07, 2/10, 4/12)
+- Replays tant que l'abonnement est actif ; accès suspendu si impayé [proposé]
 
 ## Contrats
 - **B2B uniquement** : convention signée ; 70 % au plus tard 15 jours avant le début ; 30 % après ; attestation remise après paiement des 30 %
@@ -59,4 +60,4 @@ Dernière mise à jour : 06/12/2026. [S] = supposé / non vérifié.
 - Modèle de contrat : **à rédiger** (rappel)
 
 ## À définir
-- Offre universités détaillée (enseignements + formations du samedi) ; prospection B2B et petites entreprises ; fidélisation ; règles de paiement du Pass (proposées) ; concurrents et présence en ligne (plus tard)
+- Offre universités détaillée (enseignements + formations du samedi) ; prospection B2B et petites entreprises ; fidélisation ; échéance exacte du paiement Pass ; acquisition des premiers inscrits (proposition 06/12) ; concurrents et présence en ligne (plus tard)
