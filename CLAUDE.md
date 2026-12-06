@@ -85,3 +85,9 @@ Claude est **responsable de toutes les stratégies marketing et commerciales** d
 - Voir avec Lianiaina la rédaction des supports par l'assistant produits
 - Catalogue 2027 à mettre à jour
 - Modèle de contrat B2B à rédiger
+
+## Points techniques en suspens
+- Dossier D:\MDC (PC de Tiavina) non accessible depuis cette session ; s'y connecter couperait l'envoi de messages aux autres assistants → ne pas demander l'accès sans accord de Tiavina
+- Instructions plateforme client pour « Assistant Dev » (ne rien lancer) : à coller par Tiavina (envoi bloqué depuis cette session)
+- Branche `claude/infos` à supprimer sur GitHub (par Tiavina)
+- Anciennes pull requests #1 et #2 : contiennent encore les données sensibles → demande de purge à GitHub Support (par Tiavina)

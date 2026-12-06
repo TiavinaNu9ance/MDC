@@ -59,4 +59,4 @@ Dernière mise à jour : 06/12/2026. [S] = supposé / non vérifié.
 - Modèle de contrat : **à rédiger** (rappel)
 
 ## À définir
-- Prospection B2B et petites entreprises ; fidélisation ; offre universités détaillée ; concurrents et présence en ligne (plus tard)
+- Offre universités détaillée (enseignements + formations du samedi) ; prospection B2B et petites entreprises ; fidélisation ; règles de paiement du Pass (proposées) ; concurrents et présence en ligne (plus tard)

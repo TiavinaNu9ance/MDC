@@ -38,9 +38,8 @@ Dernière mise à jour : 06/12/2026. [S] = supposé / non vérifié.
   - **Concurrence** : selon Tiavina, aucun concurrent ne propose une offre comme celle-ci → **MDC est le premier et doit le rester** (lancer vite, nommer et marquer les offres)
 
 ## Autres temps forts 2027 (non retenus pour l'instant)
-- Black Friday **ven. 26/11/2027** · Cyber Monday **lun. 29/11/2027** · 11.11 jeu. 11/11
-- Nouvel an / bonnes résolutions (janvier) · Saint-Valentin dim. 14/02 · Fête des mères (Madagascar, dernier dim. de mai : 30/05 [S]) · Fête des pères dim. 20/06 [S] · Fête de l'Indépendance sam. 26/06 · rentrée universitaire (date [?]) · Noël / fin d'année
+- 11.11 jeu. 11/11 · Nouvel an / bonnes résolutions (janvier) · Saint-Valentin dim. 14/02 · Fête des mères (Madagascar, dernier dim. de mai : 30/05 [S]) · Fête des pères dim. 20/06 [S] · rentrée universitaire (date [?]) · Noël / fin d'année
 - Contrainte : calendrier des Pass publié à M-2 → offre Black Friday à préparer dès septembre (calendrier de décembre publié début octobre)
 
 ## À définir
-- Validation du calendrier des masterclass ; objectifs marketing chiffrés ; personas ; concurrents ; présence en ligne et site
+- Objectifs marketing chiffrés ; personas (profil type de chaque cible) ; montant des offres Indépendance et Black Friday ; IA dans les formations ; Passeport compétences ; concurrents ; présence en ligne et site
