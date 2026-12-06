@@ -28,14 +28,14 @@ Dernière mise à jour : 06/12/2026. [S] = supposé / non vérifié.
 - **Principes des opérations validés (06/12)** ; offres chiffrées à définir :
   - **Indépendance (sam. 26/06)** : « Semaine de l'indépendance numérique » lun. 21 → ven. 25/06 (1 défi gratuit/jour Excel, Power BI, IA sur Facebook/WhatsApp), offre spéciale sur les Pass de juillet ; pas de direct le 26 (jour férié). Calendrier de juillet publié début mai.
   - **Black Friday (ven. 26/11) → Cyber Monday (lun. 29/11)** : « Black Data Week » lun. 22 → lun. 29/11 ; offre phare : Pass payés d'avance sur 3 mois à prix réduit (ex. 3 mois de Pass Intégral au prix de 2, à valider) pour démarrer en janvier ; Cyber Monday = dernière chance en ligne. Préparation dès septembre.
-- **Signature MDC** = élément distinctif des **offres** face aux concurrents (précisé par Tiavina 06/12). Propositions Claude (en attente) :
-  1. **1 formation = 1 livrable concret** (déjà validé pour Excel / Power BI, à étendre à l'IA)
-  2. **IA intégrée dans chaque formation Excel et Power BI** (« Excel / Power BI augmentés par l'IA »)
-  3. **Suivi 30 jours après la formation** (questions par WhatsApp au formateur, formalisé)
-  4. **Garantie « on revient »** : 1 séance de 2 h offerte si le participant n'est pas autonome sur son livrable
-  5. **Passeport compétences MDC** : niveaux et livrables validés, montrables à un employeur (lien universités et plateforme client)
-  - Phrase de signature proposée : « Vous repartez avec un résultat, pas juste une attestation. »
-  - À confirmer par l'analyse des concurrents (reportée)
+- **Signature MDC** = élément distinctif des **offres** face aux concurrents (décisions Tiavina 06/12) :
+  1. **1 formation = 1 livrable concret** — **validé** (Excel, Power BI, et IA)
+  2. **IA dans les formations** — Excel : compliqué (la plupart des participants n'ont pas de licence Excel originale) ; Power BI : souhaité, à condition d'annoncer que seule une **licence / un compte IA** est nécessaire — **à étudier avant engagement**. Piste Claude : utiliser des assistants IA en version gratuite (ChatGPT, Gemini, Claude) à côté du logiciel, sans dépendre d'une licence Microsoft
+  3. **Suivi après formation** — **validé** : **30 jours pour les particuliers, 1 an pour les entreprises**
+  4. Garantie « on revient » — **refusée** (niveaux des participants trop variés)
+  5. **Passeport compétences MDC** — bonne idée, informations publiques pour les employeurs si besoin — **à étudier**
+  - Phrase de signature proposée : « Vous repartez avec un résultat, pas juste une attestation. » [en attente]
+  - **Concurrence** : selon Tiavina, aucun concurrent ne propose une offre comme celle-ci → **MDC est le premier et doit le rester** (lancer vite, nommer et marquer les offres)
 
 ## Autres temps forts 2027 (non retenus pour l'instant)
 - Black Friday **ven. 26/11/2027** · Cyber Monday **lun. 29/11/2027** · 11.11 jeu. 11/11
