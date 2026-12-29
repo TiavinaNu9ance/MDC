@@ -9,9 +9,9 @@
   --on-primary: #FFFFFF;
   --accent: #C89B2A;      /* or de la charte MDC */
   --accent-2: #E3BE5B;
-  --excel: #1E9E5A; --pbi: #E0A100; --ia: #7C5CFF; --notion: #3A3A3A;
+  --excel: #1E9E5A; --pbi: #E0A100; --ia: #7C5CFF;
   /* Teintes foncées des domaines pour le texte (contraste AA ≥ 4,5:1) */
-  --excel-ink: #167A43; --pbi-ink: #8A6500; --ia-ink: #6741D9; --notion-ink: #3A3A3A; --accent-ink: #8A6A12;
+  --excel-ink: #167A43; --pbi-ink: #8A6500; --ia-ink: #6741D9; --accent-ink: #8A6A12;
 
   --bg: #F8F7F3; --surface: #FFFFFF; --surface-2: #EFEEE8;
   --text: #0E2537; --text-2: #4A5668; --text-3: #5F6B7D;
@@ -28,8 +28,8 @@
 :root[data-theme="dark"] {
   --bg: #07141F; --surface: #0E2234; --surface-2: #142C42;
   --text: #F1EFE8; --text-2: #AEB8C6; --text-3: #8792A5;
-  --excel-ink: #3FBF7A; --pbi-ink: #E0A100; --ia-ink: #9D85FF; --notion-ink: #D6D6D6; --accent-ink: #C89B2A;
-  --line: rgba(255,255,255,.09); --primary: #E3BE5B; --primary-2: #F0D488; --on-primary: #0E2537; --notion: #D6D6D6;
+  --excel-ink: #3FBF7A; --pbi-ink: #E0A100; --ia-ink: #9D85FF; --accent-ink: #C89B2A;
+  --line: rgba(255,255,255,.09); --primary: #E3BE5B; --primary-2: #F0D488; --on-primary: #0E2537;
   --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.3); color-scheme: dark;
 }
 
@@ -157,7 +157,6 @@ svg [stroke], .icon-btn svg, .tile__ic svg, .coords__ic svg, .btn svg, .totop sv
 .chip--excel { --c: var(--excel); top: 6%; left: 0; }
 .chip--pbi { --c: var(--pbi); top: 14%; right: -2%; }
 .chip--ia { --c: var(--ia); bottom: 14%; left: -4%; }
-.chip--notion { --c: var(--notion); bottom: 4%; right: 6%; }
 .toast { position: absolute; top: 48%; right: -6%; display: flex; gap: 10px; align-items: center; padding: 12px 16px 12px 12px; border-radius: 16px; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow-lg); }
 .toast__ic { width: 32px; height: 32px; border-radius: 10px; display: grid; place-items: center; background: var(--accent); color: #0E2537; font-weight: 800; }
 .toast b { display: block; font-size: 14px; } .toast small { color: var(--text-3); font-size: 12.5px; }
@@ -191,7 +190,6 @@ svg [stroke], .icon-btn svg, .tile__ic svg, .coords__ic svg, .btn svg, .totop sv
 .tabs { position: relative; display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 5px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow); margin-bottom: 28px; }
 .tab { position: relative; z-index: 1; border: 0; background: none; padding: 10px 20px; border-radius: 999px; font-weight: 600; font-size: 15px; color: var(--text-2); cursor: pointer; transition: color .25s; }
 .tab.is-active { color: #fff; }
-.tab.is-active[data-tab="notion"] { color: var(--bg); }
 .tabs__ink { position: absolute; z-index: 0; top: 5px; left: 0; height: calc(100% - 10px); border-radius: 999px; background: var(--ci, var(--c, var(--primary))); transition: transform .45s var(--ease), width .45s var(--ease), background .3s; }
 .panel__intro { font-size: 17px; color: var(--text-2); max-width: 720px; margin-bottom: 24px; }
 .panel.is-active .course { animation: rise .6s var(--ease) both; }
@@ -663,6 +661,6 @@ h2 { font-weight: 700; font-size: clamp(32px, 4.6vw, 52px); line-height: 1.07; }
 .ncard:only-child .ncard__top img { width: 34px; height: 34px; }
 .ncard:only-child h3 { font-size: 24px; }
 .seg-tabs[hidden] { display: none !important; }
-:root[data-theme="dark"] .tab.is-active:not([data-tab="notion"]) { color: #0E2537; }
+:root[data-theme="dark"] .tab.is-active { color: #0E2537; }
 :root[data-theme="dark"] .course--top::before { color: #0E2537; }
 @media (max-width: 640px) { .ncard:only-child { padding: 20px 18px 20px 24px; } .ncard:only-child h3 { font-size: 20px; } }

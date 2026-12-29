@@ -14,7 +14,7 @@
   var HUBSPOT_PORTAL_ID = '';
   var HUBSPOT_FORM_GUID = '';
   var CONTACT_EMAIL = 'contact@datacamp.business';
-  var TYPED_WORDS = ['Excel', 'Power BI', 'intelligence artificielle', 'Notion', 'tableaux de bord'];
+  var TYPED_WORDS = ['Excel', 'Power BI', 'intelligence artificielle', 'tableaux de bord'];
 
   var doc = document.documentElement;
   doc.classList.add('js');
@@ -169,7 +169,7 @@
   var CAT = window.MDC_CATALOGUE || {};
   var INCLUS = ['Test de positionnement avant la formation', 'Supports PDF, exercices corrigés et jeux de données',
     'Contact du formateur après la formation', 'Attestation si présence ≥ 80 %'];
-  var DOMAINES = { excel: 'Excel', pbi: 'Power BI', ia: 'Intelligence artificielle', notion: 'Notion' };
+  var DOMAINES = { excel: 'Excel', pbi: 'Power BI', ia: 'Intelligence artificielle' };
   var modal = $('#courseModal'), current = null;
   function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function list(arr) { return '<ul class="mlist">' + arr.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>'; }
@@ -236,7 +236,7 @@
   (function () {
     var A = window.MDC_ACTUS || { offres: [], evenements: [] };
     var apercu = /[?&]apercu\b/.test(location.search);
-    var LOGOS = { excel: 'assets/img/tools/excel.svg', pbi: 'assets/img/tools/powerbi.svg', ia: 'assets/img/tools/chatgpt.svg', notion: 'assets/img/tools/notion.png' };
+    var LOGOS = { excel: 'assets/img/tools/excel.svg', pbi: 'assets/img/tools/powerbi.svg', ia: 'assets/img/tools/chatgpt.svg' };
     var MOIS = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'];
     var today = new Date(); today.setHours(0, 0, 0, 0);
     function d(str) { if (!str) return null; var p = str.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); }

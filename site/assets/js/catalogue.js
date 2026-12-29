@@ -4,8 +4,7 @@
   var INTRO = {
     excel: "De la maîtrise des bases essentielles jusqu'à l'automatisation avancée avec Power Query et Power Pivot, pour débutants, analystes, managers ou responsables financiers.",
     pbi: "L'outil incontournable de la Business Intelligence : Power BI Desktop, DAX et Power BI Service.",
-    ia: "Optimiser la productivité, améliorer la prise de décision et automatiser : de la découverte des outils jusqu'à leur intégration stratégique.",
-    notion: "Centraliser les données, améliorer la collaboration et piloter efficacement les activités, de la prise en main jusqu'à la construction de systèmes complets et collaboratifs."
+    ia: "Optimiser la productivité, améliorer la prise de décision et automatiser : de la découverte des outils jusqu'à leur intégration stratégique."
   };
   function lvl(dom, niveau, prerequis, programme, extra) {
     var o = { niveau: niveau, prerequis: prerequis, programme: programme, intro: INTRO[dom] };
@@ -48,10 +47,5 @@
     'ia-3': lvl('ia', 'Stratégique', 'Maîtrise des niveaux 1 et 2', ['Audit et cartographie des opportunités IA', 'Conception de workflows d\'entreprise intégrant l\'IA', 'Études de cas sectorielles (finance, RH, marketing…)', 'Gouvernance IA : risques, sécurité, conformité'], { public: 'Managers, DSI, chefs de projet', format: ATT.format }),
     'ia-pack': pack('ia', 'Les 3 niveaux, adapté à tous les secteurs professionnels', ['Niveau 1 Découverte (12 h)', 'Niveau 2 Imprégnation (12 h)', 'Niveau 3 Exploitation (15 h)'], null, ATT),
 
-    /* ---------- NOTION ---------- */
-    'notion-1': lvl('notion', 'Débutant', 'Aucun', ['Introduction à Notion : concepts fondamentaux', 'Prise en main de l\'interface et navigation', 'Création de contenu (textes, listes, médias, liens)', 'Structuration de pages et sous-pages', 'Création de templates simples', 'Gestion de tâches basique'], { public: 'Tous profils', format: ATT.format }),
-    'notion-2': lvl('notion', 'Intermédiaire', 'Niveau 1 ou équivalent', ['Introduction aux bases de données Notion', 'Vues multiples : table, kanban, calendrier', 'Filtres, tris et organisation dynamique', 'Structuration de workflows simples', 'Atelier : gestionnaire de tâches avancé'], { public: 'Analystes, managers, responsables administratifs', format: ATT.format }),
-    'notion-3': lvl('notion', 'Avancé', 'Maîtrise des niveaux 1 et 2', ['Relations entre bases de données', 'Rollups et agrégation de données', 'Création de dashboards avancés', 'Introduction aux formules Notion', 'Collaboration : partage et permissions', 'Atelier : système complet projets et suivi'], { public: 'Managers, chefs de projet, équipes avancées', format: ATT.format }),
-    'notion-pack': pack('notion', 'Les 3 niveaux, adapté aux équipes opérationnelles et aux managers', ['Niveau 1 Découverte (12 h)', 'Niveau 2 Imprégnation (12 h)', 'Niveau 3 Exploitation (12 h)'], null, ATT)
   };
 })();

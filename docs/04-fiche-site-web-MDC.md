@@ -7,7 +7,7 @@
 
 | Élément | Valeur |
 |---|---|
-| Objet | Site vitrine de Madagascar Data Camp (formations Excel, Power BI, IA, Notion) |
+| Objet | Site vitrine de Madagascar Data Camp (formations Excel, Power BI et IA) |
 | Dépôt GitHub | `tiavinanu9ance/mdc`, branche **`claude/wonderful-albattani-k15jt0`**, dossier **`site/`** |
 | Technique | HTML, CSS et JavaScript, sans outil de build ; `contact.php` pour l'envoi du formulaire |
 | Domaine | `datacamp.business` (Namecheap) [V] |
@@ -34,7 +34,9 @@
 | 13 | Fond qui bouge en continu façon Apple, autre police | Dégradés fluides animés en CSS + halo tournant ; police système Apple (SF Pro) avec Inter en secours |
 | 14 | Héberger sur Netlify pour l'instant | Formulaire compatible Netlify Forms, procédure de liaison GitHub → Netlify |
 | 15 | HTTPS sur datacamp.business | Certificat PositiveSSL activé par « Server-side automation » (SSL manager cPanel, déc. 2026). `site/.htaccess` prêt avec la redirection http → https://www, **à activer seulement une fois le cadenas visible** |
-| 16 | Critique et audit (déc. 2026), corrections 1 à 7 | NIF/STAT/RCS retirés du pied de page (commentaire à compléter) ; contrastes AA (teintes `--*-ink`, `--text-3` #5F6B7D) ; cartes du catalogue allégées (icône et « Tarif sur demande » retirés, une note sous les onglets) ; vrai bouton « Voir le programme » ; actualités : carte seule en pleine largeur, badge « Bientôt » retiré, onglets masqués sans événement ; titres du pied de page en `<p>` ; bouton haut de page dans le footer |
+| 16 | Critique et audit (déc. 2026), corrections 1 à 7 | NIF/STAT/RCS retirés du pied de page ; contrastes AA (teintes `--*-ink`, `--text-3` #5F6B7D) ; cartes du catalogue allégées (icône et « Tarif sur demande » retirés, une note sous les onglets) ; vrai bouton « Voir le programme » ; actualités : carte seule en pleine largeur, badge « Bientôt » retiré, onglets masqués sans événement ; titres du pied de page en `<p>` ; bouton haut de page dans le footer |
+| 17 | Plus de formation Notion | Onglet, 4 cartes, fiches, puce de l'accueil, option du formulaire, mot animé et mentions retirés ; chiffres passés à 3 domaines et 11 modules |
+| 18 | Ne pas afficher NIF/STAT/RCS | Retirés du pied de page et des mentions légales |
 
 **À ne pas refaire** : fond 3D, personnages 3D (rejetés). Ne rien copier du concurrent.
 
@@ -43,7 +45,7 @@
 | Élément | Valeur |
 |---|---|
 | Couleurs | Navy charte **#1B2B5E** [V] · bleu nuit du logo **#0E2537** [V] · or **#C89B2A** [V] · bleu secondaire #34508F · fond crème #F8F7F3 |
-| Couleurs des domaines | Excel #1E9E5A · Power BI #E0A100 · IA #7C5CFF · Notion #3A3A3A |
+| Couleurs des domaines | Excel #1E9E5A · Power BI #E0A100 · IA #7C5CFF (texte : `--excel-ink` #167A43 · `--pbi-ink` #8A6500 · `--ia-ink` #6741D9) |
 | Police | `-apple-system` / SF Pro (appareils Apple), **Inter** sinon (Google Fonts) |
 | Slogan | « Former aujourd'hui pour performer demain » [V] |
 | Engagements | Excellence pédagogique · Pertinence business · Impact durable [V] |
@@ -55,7 +57,7 @@ Toutes les couleurs se modifient en haut de `site/assets/css/style.css` (variabl
 ## 4. Contenu du site (ordre des sections)
 
 1. **Accueil** : accroche, texte qui s'écrit (Excel, Power BI…), tableau de bord animé avec logos des logiciels
-2. **Chiffres** : 2022 (création) · 4 domaines · 14 modules · 6 étapes
+2. **Chiffres** : 2022 (création) · 3 domaines · 11 modules (niveaux, hors packs) · 6 étapes
 3. **Ils nous ont fait confiance** : 2 bandeaux défilants (logos + noms)
 4. **Catalogue 2026** : onglets par domaine, 24 cartes, fiche détaillée au clic, bouton devis pré-rempli
 5. **Démarche en 6 étapes** (fond sombre)
@@ -64,7 +66,7 @@ Toutes les couleurs se modifient en haut de `site/assets/css/style.css` (variabl
 8. **Entreprises & FMFP** : accompagnement FMFP, clé en main, présentiel ou en ligne, projets data/BI, attestation, particuliers
 9. **FAQ** (6 questions)
 10. **Contact** : formulaire, WhatsApp, e-mail, téléphone, horaires, adresse
-11. **Pied de page** : NIF, STAT, RCS, mentions légales
+11. **Pied de page** : © MDC SARLU, mentions légales (pas de NIF/STAT/RCS affichés, décision de Tiavina)
 
 Coordonnées affichées [V] : contact@datacamp.business · +261 38 59 637 90 (téléphone et WhatsApp) · lundi–vendredi 8h00–16h30 · Lot II L 4 DE Ankadivato, Antananarivo 101.
 

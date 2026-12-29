@@ -18,7 +18,7 @@ window.MDC_ACTUS = {
       titre: 'Plan de formation data 2027 financé FMFP',
       statut: 'Bientôt',               // ex. 'Inscriptions ouvertes', 'Places limitées', 'Complet', 'Bientôt'
       date: '', fin: '',
-      domaine: 'excel',                // excel, pbi, ia, notion ou '' (logo affiché)
+      domaine: 'excel',                // excel, pbi, ia ou '' (logo affiché)
       lieu: 'Dans vos locaux ou en ligne',
       format: 'Intra-entreprise',
       description: 'Construisez avec nous le plan de formation Excel, Power BI et IA de vos équipes pour 2027, avec le montage du dossier FMFP.',
