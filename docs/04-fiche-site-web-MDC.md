@@ -33,6 +33,8 @@
 | 12 | Section actualités | Section « Actualités » avec deux onglets : Offres de formation et Événements |
 | 13 | Fond qui bouge en continu façon Apple, autre police | Dégradés fluides animés en CSS + halo tournant ; police système Apple (SF Pro) avec Inter en secours |
 | 14 | Héberger sur Netlify pour l'instant | Formulaire compatible Netlify Forms, procédure de liaison GitHub → Netlify |
+| 15 | HTTPS sur datacamp.business | Certificat PositiveSSL activé par « Server-side automation » (SSL manager cPanel, déc. 2026). `site/.htaccess` prêt avec la redirection http → https://www, **à activer seulement une fois le cadenas visible** |
+| 16 | Critique et audit (déc. 2026), corrections 1 à 7 | NIF/STAT/RCS retirés du pied de page (commentaire à compléter) ; contrastes AA (teintes `--*-ink`, `--text-3` #5F6B7D) ; cartes du catalogue allégées (icône et « Tarif sur demande » retirés, une note sous les onglets) ; vrai bouton « Voir le programme » ; actualités : carte seule en pleine largeur, badge « Bientôt » retiré, onglets masqués sans événement ; titres du pied de page en `<p>` ; bouton haut de page dans le footer |
 
 **À ne pas refaire** : fond 3D, personnages 3D (rejetés). Ne rien copier du concurrent.
 

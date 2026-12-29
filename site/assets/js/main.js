@@ -119,6 +119,7 @@
     ink.style.width = tab.offsetWidth + 'px';
     ink.style.transform = 'translateX(' + tab.offsetLeft + 'px)';
     ink.style.setProperty('--c', getComputedStyle(tab).getPropertyValue('--c'));
+    ink.style.setProperty('--ci', getComputedStyle(tab).getPropertyValue('--ci'));
   }
   function selectTab(name, focus) {
     tabs.forEach(function (t) {
@@ -150,8 +151,9 @@
   $$('.price').forEach(function (p) {
     p.innerHTML = SHOW_PRICES
       ? fmt.format(+p.getAttribute('data-price')) + ' Ar <small>/ participant</small>'
-      : '<small>Tarif sur demande</small>';
+      : '';
   });
+  var priceNote = $('#priceNote'); if (priceNote && SHOW_PRICES) priceNote.remove();
 
   /* ----- Sujet pré-rempli selon le bouton cliqué ----- */
   var subj = $('#f-subject'), dom = $('#f-dom');
@@ -175,6 +177,7 @@
     var id = c.getAttribute('data-id'), d = CAT[id] || {}, panel = c.closest('.panel');
     current = c;
     modal.style.setProperty('--c', getComputedStyle(panel).getPropertyValue('--c'));
+    modal.style.setProperty('--ci', getComputedStyle(panel).getPropertyValue('--ci'));
     $('#mLvl').textContent = $('.course__lvl', c).textContent;
     var lg = $('.course__logo', c), ml = $('#mLogo');
     if (lg) { ml.src = lg.getAttribute('src'); ml.hidden = false; } else ml.hidden = true;
@@ -208,7 +211,7 @@
   }
   function closeModal() {
     modal.classList.add('is-closing');
-    setTimeout(function () { modal.classList.remove('is-closing'); if (modal.close) modal.close(); else modal.removeAttribute('open'); doc.classList.remove('modal-open'); if (current) current.focus(); }, reduce ? 0 : 220);
+    setTimeout(function () { modal.classList.remove('is-closing'); if (modal.close) modal.close(); else modal.removeAttribute('open'); doc.classList.remove('modal-open'); if (current) ($('.course__more', current) || current).focus(); }, reduce ? 0 : 220);
   }
   $$('[data-close]', modal).forEach(function (b) { b.addEventListener('click', closeModal); });
   modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
@@ -227,7 +230,6 @@
     var d = CAT[c.getAttribute('data-id')], desc = $('[data-desc]', c);
     if (d && d.resume && desc) desc.textContent = d.resume; else if (desc) desc.remove();
     c.addEventListener('click', function () { openCourse(c); });
-    c.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openCourse(c); } });
   });
 
   /* ----- Actualités : offres de formation et événements ----- */
@@ -240,7 +242,7 @@
     function d(str) { if (!str) return null; var p = str.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); }
     function longDate(dt) { return dt.getDate() + ' ' + MOIS[dt.getMonth()] + ' ' + dt.getFullYear(); }
     function badge(dt) {
-      if (!dt) return '<div class="nbadge nbadge--soon"><b>Bientôt</b></div>';
+      if (!dt) return '';
       return '<div class="nbadge"><b>' + dt.getDate() + '</b><span>' + MOIS[dt.getMonth()] + '</span><small>' + dt.getFullYear() + '</small></div>';
     }
     function visible(x) { return !x.exemple || apercu; }
@@ -276,6 +278,8 @@
     $('#newsEvents').innerHTML = (futurs.length ? futurs.map(function (x) { return card(x, 'evenements'); }).join('') : empty('evenements')) +
       passes.map(function (x) { return card(x, 'evenements', true); }).join('');
     $('#nOffres').textContent = offres.length; $('#nEvents').textContent = futurs.length;
+    /* Pas d'événement à venir ni passé : on masque les onglets (un seul contenu à montrer) */
+    if (!futurs.length && !passes.length) { var seg = $('.seg-tabs'); if (seg) seg.hidden = true; }
     $$('.seg-tab').forEach(function (t) {
       t.addEventListener('click', function () {
         var k = t.getAttribute('data-news');
